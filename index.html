@@ -13,11 +13,11 @@
   <meta property="og:description" content="安卓公开版与赞助预览版下载。选一座球馆，约球友来一局。">
   <meta property="og:image" content="share.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="media/app-icon.png" type="image/png">
+  <link rel="icon" href="app-icon.png" type="image/png">
   <link rel="stylesheet" href="site.css">
-  <script defer src="vendor/gsap.min.js"></script>
-  <script defer src="vendor/nacl-fast.min.js"></script>
-  <script defer src="downloads/sponsor-info.js"></script>
+  <script defer src="gsap.min.js"></script>
+  <script defer src="nacl-fast.min.js"></script>
+  <script defer src="sponsor-info.js"></script>
   <script defer src="site.js?v=2"></script>
   <script defer src="sponsor.js?v=2"></script>
 </head>
@@ -25,7 +25,7 @@
   <a class="skip" href="#top">跳到游戏介绍</a>
   <header class="masthead">
     <div class="wrap nav-bar">
-      <a class="brand" href="#overview" aria-label="羽界羽球首页"><img src="media/feather.svg" alt="" width="30" height="30"><b>羽界羽球</b></a>
+      <a class="brand" href="#overview" aria-label="羽界羽球首页"><img src="feather.svg" alt="" width="30" height="30"><b>羽界羽球</b></a>
       <nav class="page-links" aria-label="页面导航">
         <a href="#overview" aria-current="location">概览</a><a href="#updates">版本更新</a><a href="#courts">球馆</a><a href="#local">联机</a>
       </nav>
@@ -35,8 +35,8 @@
     <section id="overview" class="wrap overview" aria-labelledby="game-title">
       <div class="poster">
         <picture class="athlete">
-          <source media="(max-width: 600px)" srcset="media/lee-zii-jia-small.webp">
-          <img src="media/lee-zii-jia.webp" width="885" height="683" alt="游戏主菜单中的李梓嘉握拳庆祝" fetchpriority="high">
+          <source media="(max-width: 600px)" srcset="lee-zii-jia-small.webp">
+          <img src="lee-zii-jia.webp" width="885" height="683" alt="游戏主菜单中的李梓嘉握拳庆祝" fetchpriority="high">
         </picture>
         <div class="poster-copy">
           <p class="genre">3D 羽毛球单打游戏</p>
@@ -44,7 +44,7 @@
           <p class="lead">选李宗伟、林丹或石宇奇上场。用高远球把对手压到底线，再上网放一拍短球。</p>
           <div class="downloads">
             <div class="public-row">
-              <a class="btn primary download" href="downloads/羽界羽球3.5Preview-Fix.apk" download="羽界羽球3.5Preview-Fix.apk"><span class="download-icon" aria-hidden="true">↓</span>下载公开版</a>
+              <a class="btn primary download" href="yujie-3.5Preview-Fix.apk" download="羽界羽球3.5Preview-Fix.apk"><span class="download-icon" aria-hidden="true">↓</span>下载公开版</a>
               <div class="file-meta"><b>3.5Preview-Fix</b><span>Android 8.0+ · 16.2 MB</span></div>
             </div>
             <p class="public-feedback" role="status"></p>
@@ -75,14 +75,14 @@
             <div><dt>局间补给</dt><dd>人机会主动打边线。赢下一局后，如果整场比赛还未结束，可以在下一局前补给。</dd></div>
           </dl>
         </div>
-        <figure class="release-visual"><img src="media/touch-settings.webp" width="1313" height="660" loading="lazy" alt="游戏中的触控设置，可移动摇杆、调整按键大小与透明度"><figcaption>3.8 游戏截图<span>触控设置</span></figcaption></figure>
+        <figure class="release-visual"><img src="touch-settings.webp" width="1313" height="660" loading="lazy" alt="游戏中的触控设置，可移动摇杆、调整按键大小与透明度"><figcaption>3.8 游戏截图<span>触控设置</span></figcaption></figure>
       </article>
       <article class="release" id="notes35">
         <div class="release-copy"><span class="build">3.5Preview-Fix</span><h3>把主场选在常州或杭州</h3>
           <dl class="changes"><div><dt>国内赛事</dt><dd>进入常州的中国公开赛，或在杭州挑战世界羽联巡回赛总决赛。球馆区可以预览这两座场地。</dd></div>
           <div><dt>公开下载</dt><dd>原 3.0Pro 下载入口已更新为本版。安卓手机可直接下载安装，也可以和同一 Wi-Fi 下的球友开房对打。</dd></div></dl>
         </div>
-        <figure class="release-visual"><img src="media/chinaopen.webp" width="720" height="405" loading="lazy" alt="常州中国公开赛的绿色比赛场与紫色看台"><figcaption>3.5 游戏场景<span>中国公开赛，常州</span></figcaption></figure>
+        <figure class="release-visual"><img src="chinaopen.webp" width="720" height="405" loading="lazy" alt="常州中国公开赛的绿色比赛场与紫色看台"><figcaption>3.5 游戏场景<span>中国公开赛，常州</span></figcaption></figure>
       </article>
       <details class="install"><summary>安卓手机怎么安装？</summary><p>两个版本均支持 Android 8.0 及以上。下载完成后，在浏览器的下载记录中打开 APK，按系统提示安装。从本站 3.5 升到 3.8 可直接覆盖安装。3.8 安装后的系统版本号显示为 <bdi>3.8Preview-Step.1</bdi>。</p></details>
     </section>
@@ -100,9 +100,9 @@
           <label><input type="radio" name="court" value="arctic"><strong>北极公开赛</strong><small>万塔</small></label>
           <label><input type="radio" name="court" value="beijing"><strong>2008 北京决赛</strong><small>北京</small></label>
         </fieldset>
-        <figure class="court-view"><img id="court-img" src="media/england.webp" srcset="media/england-small.webp 720w, media/england.webp 1760w" sizes="(max-width: 767px) 92vw, 62vw" width="1760" height="990" loading="lazy" alt="全英公开赛的灰色比赛场"><figcaption id="court-caption" aria-live="polite">全英公开赛<span>伯明翰</span></figcaption></figure>
+        <figure class="court-view"><img id="court-img" src="england.webp" srcset="england-small.webp 720w, england.webp 1760w" sizes="(max-width: 767px) 92vw, 62vw" width="1760" height="990" loading="lazy" alt="全英公开赛的灰色比赛场"><figcaption id="court-caption" aria-live="polite">全英公开赛<span>伯明翰</span></figcaption></figure>
       </div>
-      <details class="strokes"><summary>有哪些击球动作？</summary><p>正手高远球、网前搓球、起跳扣杀、后场吊球、平抽挡、反手击球、假杀真吊。</p><a href="media/match-controls.webp" data-match-preview>查看手机操作界面 ↗</a></details>
+      <details class="strokes"><summary>有哪些击球动作？</summary><p>正手高远球、网前搓球、起跳扣杀、后场吊球、平抽挡、反手击球、假杀真吊。</p><a href="match-controls.webp" data-match-preview>查看手机操作界面 ↗</a></details>
     </section>
     <section class="wrap section local" id="local" aria-labelledby="local-title">
       <h2 id="local-title">约球友打一局。</h2><p class="section-intro">两台安卓手机，一人守半场。</p>
@@ -112,9 +112,9 @@
           <li><strong>把四位房号给朋友</strong><p>一人选好球员，点「创建房间」。另一人输入房号，点「加入房间」。</p></li>
           <li><strong>准备好就发球</strong><p>双方都点「准备」，房主就能开始比赛。</p></li>
         </ol>
-        <a class="btn secondary download" href="downloads/羽界羽球3.5Preview-Fix.apk" download="羽界羽球3.5Preview-Fix.apk"><span aria-hidden="true">↓</span>下载公开版</a>
+        <a class="btn secondary download" href="yujie-3.5Preview-Fix.apk" download="羽界羽球3.5Preview-Fix.apk"><span aria-hidden="true">↓</span>下载公开版</a>
         <p class="public-feedback" role="status"></p>
-      </div><figure class="room-view"><img src="media/room.webp" srcset="media/room-small.webp 680w, media/room.webp 1160w" sizes="(max-width: 767px) 92vw, 50vw" width="1160" height="572" loading="lazy" alt="两名玩家在局域网房间里选好球员，等待房主开赛"></figure></div>
+      </div><figure class="room-view"><img src="room.webp" srcset="room-small.webp 680w, room.webp 1160w" sizes="(max-width: 767px) 92vw, 50vw" width="1160" height="572" loading="lazy" alt="两名玩家在局域网房间里选好球员，等待房主开赛"></figure></div>
     </section>
   </main>
   <footer class="wrap footer"><b>羽界羽球</b><a href="#overview">回到顶部 ↑</a></footer>
@@ -122,7 +122,7 @@
   <dialog id="sponsor-dialog" aria-labelledby="sponsor-title">
     <div class="dialog-head"><span class="build">3.8Preview-Step-Fix</span><button type="button" class="close" data-close aria-label="关闭赞助下载">×</button></div>
     <h2 id="sponsor-title">赞助版下载</h2>
-    <form id="sponsor-form" data-parts-url="downloads/sponsor-parts.js" novalidate>
+    <form id="sponsor-form" data-parts-url="sponsor-parts.js" novalidate>
       <label for="sponsor-code">赞助口令</label>
       <p id="code-help">输入赞助时收到的口令，匹配后会自动开始下载。</p>
       <input id="sponsor-code" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" maxlength="64" aria-describedby="code-help code-status">
@@ -134,7 +134,7 @@
   <dialog id="match-preview" aria-labelledby="preview-title">
     <div class="dialog-head"><h2 id="preview-title">手机操作界面</h2><button class="close" type="button" data-close aria-label="关闭比赛截图">×</button></div>
     <p>左手用摇杆跑位，右手起跳、击球。时机模式下，指针到绿区回重球，到黄区轻回，落在红区则会失误。</p>
-    <img src="media/match-controls.webp" width="1320" height="654" loading="lazy" alt="手机比赛画面中，左侧为移动摇杆，右侧为起跳和击球按钮">
+    <img src="match-controls.webp" width="1320" height="654" loading="lazy" alt="手机比赛画面中，左侧为移动摇杆，右侧为起跳和击球按钮">
   </dialog>
 </body>
 </html>
