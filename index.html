@@ -1,138 +1,138 @@
 <!doctype html>
-<html lang="zh-CN" data-type="software" data-radius="soft" data-ground="sage" data-buttons="pill" data-motion>
+<html lang="zh-CN">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="page-type" content="software">
-  <meta name="site-kind" content="gaming">
-  <meta name="theme-color" content="#101412">
+  <meta name="theme-color" content="#f4f6f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#101714" media="(prefers-color-scheme: dark)">
   <title>羽界羽球 · 3D 羽毛球单打游戏</title>
-  <meta name="description" content="在五座球馆挑战男单赛事，或和同一 Wi-Fi 下的球友打一场。下载羽界羽球 3.0Pro-LAN-MAX 安卓版。">
+  <meta name="description" content="下载羽界羽球安卓公开版 3.5Preview-Fix，或凭赞助口令下载 3.8Preview-Step-Fix。查看步伐、救球与触控更新，浏览七座球馆和局域网联机指南。">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:title" content="羽界羽球 · 3D 羽毛球单打游戏">
-  <meta property="og:description" content="去全英赛打单打，回到北京挑战林丹，也可以开个房间和球友过招。">
+  <meta property="og:description" content="安卓公开版与赞助预览版下载。选一座球馆，约球友来一局。">
   <meta property="og:image" content="share.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/png" href="media/app-icon.png">
-  <link rel="stylesheet" href="assets/system.css">
-  <link rel="stylesheet" href="assets/motion/motion.css">
-  <link rel="stylesheet" href="assets/layout/layout.css">
-  <link rel="stylesheet" href="assets/moments/marquee-row/moment.css">
+  <link rel="icon" href="media/app-icon.png" type="image/png">
   <link rel="stylesheet" href="site.css">
-  <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
-  <script src="site.js" defer></script>
+  <script defer src="vendor/gsap.min.js"></script>
+  <script defer src="vendor/nacl-fast.min.js"></script>
+  <script defer src="downloads/sponsor-info.js"></script>
+  <script defer src="site.js"></script>
+  <script defer src="sponsor.js"></script>
 </head>
 <body>
-  <!-- Gaming · soot-pale-lime · photo hero / media band · pill · in-game feather mark · marquee-row. -->
-  <header class="nav nav--mega masthead">
-    <div class="wrap nav__bar">
-      <a class="skip-link" href="#top">跳到游戏介绍</a>
-      <a class="nav__logo brand" href="#overview" aria-label="羽界羽球首页">
-        <img width="32" height="32" src="media/feather.svg" alt="">
-        <span>羽界羽球</span>
-      </a>
-      <nav class="nav__links page-links" aria-label="页面导航">
-        <a class="nav__link" href="#overview" aria-current="location">概览</a>
-        <a class="nav__link" href="#courts">球馆</a>
-        <a class="nav__link" href="#local">联机</a>
+  <a class="skip" href="#top">跳到游戏介绍</a>
+  <header class="masthead">
+    <div class="wrap nav-bar">
+      <a class="brand" href="#overview" aria-label="羽界羽球首页"><img src="media/feather.svg" alt="" width="30" height="30"><b>羽界羽球</b></a>
+      <nav class="page-links" aria-label="页面导航">
+        <a href="#overview" aria-current="location">概览</a><a href="#updates">版本更新</a><a href="#courts">球馆</a><a href="#local">联机</a>
       </nav>
     </div>
   </header>
-
   <main id="top" tabindex="-1">
-    <section class="hero hero--photo game-hero" id="overview" data-enter data-box="none" aria-labelledby="game-title">
-      <div class="wrap">
-        <div class="hero-text">
-          <div class="hero-head">
-            <div class="hero-identity">
-              <h1 id="game-title"><span class="genre">3D 羽毛球单打游戏</span><span class="game-name">羽界羽球</span></h1>
+    <section id="overview" class="wrap overview" aria-labelledby="game-title">
+      <div class="poster">
+        <picture class="athlete">
+          <source media="(max-width: 600px)" srcset="media/lee-zii-jia-small.webp">
+          <img src="media/lee-zii-jia.webp" width="885" height="683" alt="游戏主菜单中的李梓嘉握拳庆祝" fetchpriority="high">
+        </picture>
+        <div class="poster-copy">
+          <p class="genre">3D 羽毛球单打游戏</p>
+          <h1 id="game-title">羽界羽球</h1>
+          <p class="lead">选李宗伟、林丹或石宇奇上场。用高远球把对手压到底线，再上网放一拍短球。</p>
+          <div class="downloads">
+            <div class="public-row">
+              <a class="btn primary download" href="downloads/羽界羽球3.5Preview-Fix.apk" download="羽界羽球3.5Preview-Fix.apk"><span class="download-icon" aria-hidden="true">↓</span>下载公开版</a>
+              <div class="file-meta"><b>3.5Preview-Fix</b><span>Android 8.0+ · 16.2 MB</span></div>
             </div>
-            <div class="hero__text hero-intro">
-              <p class="hero__lead">用高远球把对手压到底线，再上网放一拍短球。选李宗伟、林丹或石宇奇上场，也可以约球友来一局。</p>
-              <div class="btn-row download-row">
-                <a class="btn btn--primary download" href="downloads/羽界羽球-3.0Pro-LAN-MAX.apk" download="羽界羽球-3.0Pro-LAN-MAX.apk">
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4.5-4.5L12 15l4.5-4.5M5 16v3.25c0 .4.35.75.75.75h12.5c.4 0 .75-.35.75-.75V16"/></svg>
-                  安卓手机最新版下载
-                </a>
-                <span class="package"><span>3.0Pro-LAN-MAX</span><span>APK · 10.8 MB</span></span>
-              </div>
-            </div>
-          </div>
-          <div class="match-stage">
-            <picture class="hero__bg">
-              <source media="(max-width: 639px), (max-width: 1023px) and (orientation: portrait)" srcset="media/serve-small.webp 672w, media/serve-mobile.webp 960w" sizes="(max-width: 639px) max(90vw, 48svh), 95vw">
-              <img src="media/serve.webp" width="1760" height="990" fetchpriority="high" data-source="client" data-subject="match" alt="世锦赛球场上，身穿红色球衣的石宇奇正向对面的李宗伟发球">
-            </picture>
-            <a class="view-match" href="media/match-controls.webp" data-match-preview>
-              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3.5 7V3.5H7m6 0h3.5V7m0 6v3.5H13m-6 0H3.5V13"/></svg>
-              查看手机操作界面
-            </a>
+            <button id="sponsor-open" class="sponsor-open" type="button" aria-haspopup="dialog" aria-controls="sponsor-dialog">
+              <span class="sponsor-label">仅赞助人员可下载的新版<span class="sponsor-version">（3.8Preview-Step-Fix）</span></span>
+              <span aria-hidden="true" class="arrow">↗</span>
+            </button>
+            <noscript>请启用 JavaScript 以输入赞助口令。</noscript>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section ground-inverse courts" id="courts" aria-labelledby="courts-title">
-      <div class="wrap">
-        <div class="section-head court-head">
-          <h2 id="courts-title">今天去哪座球馆？</h2>
-          <p>常规赛事每局 15 分，三局两胜。选北京决赛，就由你操控李宗伟，用 21 分制挑战巅峰林丹。</p>
+    <section class="wrap section" id="updates" aria-labelledby="updates-title">
+      <div class="section-bar"><h2 id="updates-title">版本更新</h2>
+        <div class="switch" role="group" aria-label="选择更新版本" hidden>
+          <button type="button" aria-pressed="true" aria-controls="notes38" data-version="notes38">3.8 赞助版</button>
+          <button type="button" aria-pressed="false" aria-controls="notes35" data-version="notes35">3.5 公开版</button>
         </div>
-        <fieldset class="court-browser">
-          <legend class="visually-hidden">选择赛事，查看游戏内的球场</legend>
-          <div class="court-list">
-            <label class="court-option"><span><strong>全英公开赛</strong><small>伯明翰</small></span><input type="radio" name="court" value="england" checked></label>
-            <label class="court-option"><span><strong>马来西亚公开赛</strong><small>吉隆坡</small></span><input type="radio" name="court" value="malaysia"></label>
-            <label class="court-option"><span><strong>2026 世锦赛</strong><small>巴黎</small></span><input type="radio" name="court" value="worlds"></label>
-            <label class="court-option"><span><strong>北极公开赛</strong><small>万塔</small></span><input type="radio" name="court" value="arctic"></label>
-            <label class="court-option"><span><strong>2008 北京决赛</strong><small>北京</small></span><input type="radio" name="court" value="beijing"></label>
-          </div>
-          <div class="court-stage">
-            <img data-court="england" data-source="client" data-subject="all-england" src="media/england.webp" srcset="media/england-small.webp 720w, media/england.webp 1760w" sizes="(max-width: 639px) max(90vw, 76svh), (max-width: 1023px) 100vw, max(54vw, 100svh)" width="1760" height="990" alt="伯明翰全英赛的灰色球场，球网两侧站着准备开球的球员">
-            <img data-court="malaysia" data-source="client" data-subject="malaysia" src="media/malaysia.webp" srcset="media/malaysia-small.webp 720w, media/malaysia.webp 1760w" sizes="(max-width: 639px) max(90vw, 76svh), (max-width: 1023px) 100vw, max(54vw, 100svh)" width="1760" height="990" loading="lazy" alt="马来西亚公开赛的绿色球场、深青色看台和橙色边线区">
-            <img data-court="worlds" data-source="client" data-subject="world-championships" src="media/worlds.webp" srcset="media/worlds-small.webp 720w, media/worlds.webp 1760w" sizes="(max-width: 639px) max(90vw, 76svh), (max-width: 1023px) 100vw, max(54vw, 100svh)" width="1760" height="990" loading="lazy" alt="从斜后方看巴黎世锦赛的蓝色看台、绿色场地与两位选手">
-            <img data-court="arctic" data-source="client" data-subject="arctic" src="media/arctic.webp" srcset="media/arctic-small.webp 720w, media/arctic.webp 1760w" sizes="(max-width: 639px) max(90vw, 76svh), (max-width: 1023px) 100vw, max(54vw, 100svh)" width="1760" height="990" loading="lazy" alt="从看台俯看北极公开赛的球场，两侧铺着橙红色地胶">
-            <img data-court="beijing" data-source="client" data-subject="beijing" src="media/beijing.webp" srcset="media/beijing-small.webp 720w, media/beijing.webp 1760w" sizes="(max-width: 639px) max(90vw, 76svh), (max-width: 1023px) 100vw, max(54vw, 100svh)" width="1760" height="990" loading="lazy" alt="北京决赛游戏场景，李宗伟和林丹站在球网两边，周围是蓝色围挡">
-          </div>
+      </div>
+      <article class="release" id="notes38">
+        <div class="release-copy">
+          <span class="build">3.8Preview-Step-Fix</span>
+          <h3>步伐、救球与触控</h3>
+          <dl class="changes">
+            <div><dt>步伐与救球</dt><dd>七名球员更新了后撤、跨步和回位动作。单打的经典与时机模式都可反手接杀、鱼跃救球，左手球员按持拍手完成动作。</dd></div>
+            <div><dt>自定义触控</dt><dd>拖动摇杆和动作键，调整大小、透明度。开启滑动转视角后，另一根手指仍能控制跑位。</dd></div>
+            <div><dt>局间补给</dt><dd>人机会主动打边线。赢下一局后，如果整场比赛还未结束，可以在下一局前补给。</dd></div>
+          </dl>
+        </div>
+        <figure class="release-visual"><img src="media/touch-settings.webp" width="1313" height="660" loading="lazy" alt="游戏中的触控设置，可移动摇杆、调整按键大小与透明度"><figcaption>3.8 游戏截图<span>触控设置</span></figcaption></figure>
+      </article>
+      <article class="release" id="notes35">
+        <div class="release-copy"><span class="build">3.5Preview-Fix</span><h3>把主场选在常州或杭州</h3>
+          <dl class="changes"><div><dt>国内赛事</dt><dd>进入常州的中国公开赛，或在杭州挑战世界羽联巡回赛总决赛。球馆区可以预览这两座场地。</dd></div>
+          <div><dt>公开下载</dt><dd>原 3.0Pro 下载入口已更新为本版。安卓手机可直接下载安装，也可以和同一 Wi-Fi 下的球友开房对打。</dd></div></dl>
+        </div>
+        <figure class="release-visual"><img src="media/chinaopen.webp" width="720" height="405" loading="lazy" alt="常州中国公开赛的绿色比赛场与紫色看台"><figcaption>3.5 游戏场景<span>中国公开赛，常州</span></figcaption></figure>
+      </article>
+      <details class="install"><summary>安卓手机怎么安装？</summary><p>两个版本均支持 Android 8.0 及以上。下载完成后，在浏览器的下载记录中打开 APK，按系统提示安装。从本站 3.5 升到 3.8 可直接覆盖安装。3.8 安装后的系统版本号显示为 <bdi>3.8Preview-Step.1</bdi>。</p></details>
+    </section>
+
+    <section class="wrap section" id="courts" aria-labelledby="courts-title">
+      <h2 id="courts-title">今天去哪座球馆？</h2>
+      <p class="section-intro">常规赛事每局 15 分，三局两胜。选北京决赛，就由你操控李宗伟，用 21 分制挑战巅峰林丹。</p>
+      <div class="court-layout">
+        <fieldset class="court-picker"><legend class="sr">选择赛事，查看球场</legend>
+          <label><input type="radio" name="court" value="england" checked><strong>全英公开赛</strong><small>伯明翰</small></label>
+          <label><input type="radio" name="court" value="malaysia"><strong>马来西亚公开赛</strong><small>吉隆坡</small></label>
+          <label><input type="radio" name="court" value="worlds"><strong>2026 世锦赛</strong><small>巴黎</small></label>
+          <label><input type="radio" name="court" value="chinaopen"><strong>中国公开赛</strong><small>常州</small></label>
+          <label><input type="radio" name="court" value="tourfinals"><strong>巡回赛总决赛</strong><small>杭州</small></label>
+          <label><input type="radio" name="court" value="arctic"><strong>北极公开赛</strong><small>万塔</small></label>
+          <label><input type="radio" name="court" value="beijing"><strong>2008 北京决赛</strong><small>北京</small></label>
         </fieldset>
-        <div class="strokes" data-moment="marquee-row" data-moment-opts='{"speed":24,"gap":52}' aria-label="游戏中的击球动作">
-          <ul class="mo-mq__track"><li>正手高远球</li><li>网前搓球</li><li>起跳扣杀</li><li>后场吊球</li><li>平抽挡</li><li>反手击球</li><li>假杀真吊</li></ul>
-        </div>
+        <figure class="court-view"><img id="court-img" src="media/england.webp" srcset="media/england-small.webp 720w, media/england.webp 1760w" sizes="(max-width: 767px) 92vw, 62vw" width="1760" height="990" loading="lazy" alt="全英公开赛的灰色比赛场"><figcaption id="court-caption" aria-live="polite">全英公开赛<span>伯明翰</span></figcaption></figure>
       </div>
+      <details class="strokes"><summary>有哪些击球动作？</summary><p>正手高远球、网前搓球、起跳扣杀、后场吊球、平抽挡、反手击球、假杀真吊。</p><a href="media/match-controls.webp" data-match-preview>查看手机操作界面 ↗</a></details>
     </section>
-
-    <section class="section local-play" id="local" aria-labelledby="local-title">
-      <div class="wrap">
-        <div class="section-head local-head">
-          <h2 id="local-title">约球友打一局。</h2>
-          <p>两台安卓手机，一人守半场。</p>
-        </div>
-        <div class="local-layout">
-          <div class="local-details">
-            <ol class="room-steps">
-              <li><strong>连同一个 Wi-Fi</strong><p>两台手机都打开游戏，进入「联机模式」。</p></li>
-              <li><strong>把四位房号给朋友</strong><p>一人选好球员，点「创建房间」。另一人输入房号，点「加入房间」。</p></li>
-              <li><strong>准备好就发球</strong><p>双方都点「准备」，房主就能开始比赛。</p></li>
-            </ol>
-            <a class="btn btn--primary download" href="downloads/羽界羽球-3.0Pro-LAN-MAX.apk" download="羽界羽球-3.0Pro-LAN-MAX.apk">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4.5-4.5L12 15l4.5-4.5M5 16v3.25c0 .4.35.75.75.75h12.5c.4 0 .75-.35.75-.75V16"/></svg>
-              安卓手机最新版下载
-            </a>
-          </div>
-          <div class="room-stage">
-            <img src="media/room.webp" srcset="media/room-small.webp 680w, media/room.webp 1160w" sizes="(max-width: 1023px) 90vw, 54vw" width="1160" height="572" loading="lazy" data-source="client" data-subject="multiplayer-room" alt="游戏的联机房间里，两位玩家已选好球员，等待房主开赛">
-          </div>
-        </div>
-        <footer class="site-footer"><span>羽界羽球</span><a href="#overview">回到顶部 <span aria-hidden="true">↑</span></a></footer>
-      </div>
+    <section class="wrap section local" id="local" aria-labelledby="local-title">
+      <h2 id="local-title">约球友打一局。</h2><p class="section-intro">两台安卓手机，一人守半场。</p>
+      <div class="local-layout"><div>
+        <ol class="room-steps">
+          <li><strong>连同一个 Wi-Fi</strong><p>两台手机都打开游戏，进入「联机模式」。</p></li>
+          <li><strong>把四位房号给朋友</strong><p>一人选好球员，点「创建房间」。另一人输入房号，点「加入房间」。</p></li>
+          <li><strong>准备好就发球</strong><p>双方都点「准备」，房主就能开始比赛。</p></li>
+        </ol>
+        <a class="btn secondary download" href="downloads/羽界羽球3.5Preview-Fix.apk" download="羽界羽球3.5Preview-Fix.apk"><span aria-hidden="true">↓</span>下载公开版</a>
+      </div><figure class="room-view"><img src="media/room.webp" srcset="media/room-small.webp 680w, media/room.webp 1160w" sizes="(max-width: 767px) 92vw, 50vw" width="1160" height="572" loading="lazy" alt="两名玩家在局域网房间里选好球员，等待房主开赛"></figure></div>
     </section>
   </main>
+  <footer class="wrap footer"><b>羽界羽球</b><a href="#overview">回到顶部 ↑</a></footer>
 
+  <dialog id="sponsor-dialog" aria-labelledby="sponsor-title">
+    <div class="dialog-head"><span class="build">3.8Preview-Step-Fix</span><button type="button" class="close" data-close aria-label="关闭赞助下载">×</button></div>
+    <h2 id="sponsor-title">赞助版下载</h2>
+    <form id="sponsor-form" novalidate>
+      <label for="sponsor-code">赞助口令</label>
+      <p id="code-help">输入赞助时收到的口令，匹配后会自动开始下载。</p>
+      <input id="sponsor-code" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" maxlength="64" aria-describedby="code-help code-status">
+      <p class="status" id="code-status" role="status" aria-live="polite"></p>
+      <button class="btn action" id="sponsor-submit" type="submit">验证并下载</button>
+      <a class="btn action" id="save-again" hidden>再次下载 APK</a>
+    </form>
+  </dialog>
   <dialog id="match-preview" aria-labelledby="preview-title">
-    <div class="preview-head"><h2 id="preview-title">手机操作界面</h2><form method="dialog"><button aria-label="关闭比赛截图" autofocus>关闭</button></form></div>
-    <p class="preview-controls">左手用摇杆跑位，右手起跳、击球。默认使用时机击球，指针到绿区回重球，到黄区轻回，落在红区则会失误。</p>
-    <img src="media/match-controls.webp" width="1320" height="654" loading="lazy" alt="手机比赛画面。左侧摇杆控制移动，右侧有起跳和击球按钮，上方显示双方比分。">
+    <div class="dialog-head"><h2 id="preview-title">手机操作界面</h2><button class="close" type="button" data-close aria-label="关闭比赛截图">×</button></div>
+    <p>左手用摇杆跑位，右手起跳、击球。时机模式下，指针到绿区回重球，到黄区轻回，落在红区则会失误。</p>
+    <img src="media/match-controls.webp" width="1320" height="654" loading="lazy" alt="手机比赛画面中，左侧为移动摇杆，右侧为起跳和击球按钮">
   </dialog>
 </body>
 </html>
