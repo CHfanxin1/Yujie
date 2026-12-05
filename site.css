@@ -46,6 +46,7 @@ h1 { font-size:clamp(4rem,6.9vw,7rem); line-height:1.13; font-weight:900; letter
 .public-row { display:flex; flex-wrap:wrap; align-items:center; gap:12px 17px; }
 .btn { display:inline-flex; justify-content:center; align-items:center; gap:10px; border-radius:9px; min-height:48px; padding:11px 20px; font-size:1rem; font-weight:750; line-height:1.35; }
 .primary,.action { color:var(--accent-ink); background:var(--accent); }
+.public-feedback:not(:empty) { margin-top:8px; max-width:32em; font-size:.9rem; }
 .download-icon { font:600 1.45rem/1 system-ui,sans-serif; }
 .btn:active,.sponsor-open:active { transform:translateY(1px); }
 .file-meta { font: .78rem/1.55 var(--mono); display:grid; color:#c0ccda; }

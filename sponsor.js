@@ -57,7 +57,7 @@
     if (partsRequest) return partsRequest;
     partsRequest = new Promise((resolve, reject) => {
       const script = document.createElement('script');
-      script.src = 'downloads/sponsor-parts.js';
+      script.src = form.dataset.partsUrl;
       script.onload = () => {
         script.remove();
         if (Array.isArray(window.yujieParts)) resolve(window.yujieParts);
@@ -75,6 +75,10 @@
     clearTimeout(autoCheck);
     if (busy || composing || !dialog.open) return;
     const current = ++attempt;
+    if (!window.yujieRelease || !window.nacl) {
+      feedback('赞助版验证组件未加载，请刷新页面；如问题持续，请联系站点维护者。', true);
+      return;
+    }
     try {
       const key = unlock(code.value);
       if (!key) {
@@ -116,7 +120,7 @@
       if (current !== attempt || !dialog.open) return;
       delete window.yujieParts;
       busy = code.readOnly = submit.disabled = false;
-      feedback('安装包暂时无法读取，请重试。', true);
+      feedback('3.8 安装包未能完整加载。请重试；如问题持续，请联系站点维护者核对发布文件。', true);
     }
   }
   function onEdit() {

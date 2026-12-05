@@ -1,4 +1,55 @@
 (() => {
+  // Some static hosts return their HTML homepage with status 200 for missing files.
+  // Probe the ZIP header before handing the full transfer to the browser.
+  async function checkApk(url) {
+    const stop = new AbortController();
+    const timeout = setTimeout(() => stop.abort(), 15000);
+    try {
+      const response = await fetch(url, {headers:{Range:'bytes=0-3'}, signal:stop.signal});
+      if (!response.ok || /text\/html/i.test(response.headers.get('Content-Type') || '')) return false;
+      const magic = [0x50, 0x4b, 0x03, 0x04];
+      const reader = response.body.getReader();
+      let offset = 0;
+      while (offset < magic.length) {
+        const {done, value} = await reader.read();
+        if (done) return false;
+        for (const byte of value) {
+          if (byte !== magic[offset++]) return false;
+          if (offset === magic.length) return true;
+        }
+      }
+    } finally {
+      clearTimeout(timeout);
+      stop.abort();
+    }
+  }
+  for (const link of document.querySelectorAll('a.download')) {
+    const feedback = link.closest('.downloads, .local-layout').querySelector('.public-feedback');
+    link.addEventListener('click', async event => {
+      if (location.protocol === 'file:' || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      if (link.hasAttribute('aria-busy')) return;
+      link.setAttribute('aria-busy', 'true');
+      feedback.textContent = '正在检查安装包…';
+      try {
+        if (!await checkApk(link.href)) {
+          feedback.textContent = '网站未返回 3.5 APK，请联系站点维护者补齐公开版文件。';
+          return;
+        }
+        const save = document.createElement('a');
+        save.href = link.href;
+        save.download = link.download;
+        document.body.appendChild(save);
+        save.click();
+        save.remove();
+        feedback.textContent = '';
+      } catch {
+        feedback.textContent = '暂时连不上下载地址，请稍后重试。';
+      } finally {
+        link.removeAttribute('aria-busy');
+      }
+    });
+  }
   const versionSwitch = document.querySelector('.switch');
   const versionButtons = [...versionSwitch.querySelectorAll('button')];
   function selectVersion(selected) {
@@ -23,7 +74,7 @@
     const label = choice.closest('label');
     const name = label.querySelector('strong').textContent;
     const city = label.querySelector('small').textContent;
-    const file = 'media/' + choice.value;
+    const file = new URL(choice.value, photo.src).href;
     const hasSmall = !['chinaopen', 'tourfinals'].includes(choice.value);
     photo.srcset = hasSmall ? file + '-small.webp 720w, ' + file + '.webp 1760w' : '';
     photo.src = file + '.webp';

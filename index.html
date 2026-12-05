@@ -18,8 +18,8 @@
   <script defer src="vendor/gsap.min.js"></script>
   <script defer src="vendor/nacl-fast.min.js"></script>
   <script defer src="downloads/sponsor-info.js"></script>
-  <script defer src="site.js"></script>
-  <script defer src="sponsor.js"></script>
+  <script defer src="site.js?v=2"></script>
+  <script defer src="sponsor.js?v=2"></script>
 </head>
 <body>
   <a class="skip" href="#top">跳到游戏介绍</a>
@@ -47,6 +47,7 @@
               <a class="btn primary download" href="downloads/羽界羽球3.5Preview-Fix.apk" download="羽界羽球3.5Preview-Fix.apk"><span class="download-icon" aria-hidden="true">↓</span>下载公开版</a>
               <div class="file-meta"><b>3.5Preview-Fix</b><span>Android 8.0+ · 16.2 MB</span></div>
             </div>
+            <p class="public-feedback" role="status"></p>
             <button id="sponsor-open" class="sponsor-open" type="button" aria-haspopup="dialog" aria-controls="sponsor-dialog">
               <span class="sponsor-label">仅赞助人员可下载的新版<span class="sponsor-version">（3.8Preview-Step-Fix）</span></span>
               <span aria-hidden="true" class="arrow">↗</span>
@@ -112,6 +113,7 @@
           <li><strong>准备好就发球</strong><p>双方都点「准备」，房主就能开始比赛。</p></li>
         </ol>
         <a class="btn secondary download" href="downloads/羽界羽球3.5Preview-Fix.apk" download="羽界羽球3.5Preview-Fix.apk"><span aria-hidden="true">↓</span>下载公开版</a>
+        <p class="public-feedback" role="status"></p>
       </div><figure class="room-view"><img src="media/room.webp" srcset="media/room-small.webp 680w, media/room.webp 1160w" sizes="(max-width: 767px) 92vw, 50vw" width="1160" height="572" loading="lazy" alt="两名玩家在局域网房间里选好球员，等待房主开赛"></figure></div>
     </section>
   </main>
@@ -120,7 +122,7 @@
   <dialog id="sponsor-dialog" aria-labelledby="sponsor-title">
     <div class="dialog-head"><span class="build">3.8Preview-Step-Fix</span><button type="button" class="close" data-close aria-label="关闭赞助下载">×</button></div>
     <h2 id="sponsor-title">赞助版下载</h2>
-    <form id="sponsor-form" novalidate>
+    <form id="sponsor-form" data-parts-url="downloads/sponsor-parts.js" novalidate>
       <label for="sponsor-code">赞助口令</label>
       <p id="code-help">输入赞助时收到的口令，匹配后会自动开始下载。</p>
       <input id="sponsor-code" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" maxlength="64" aria-describedby="code-help code-status">
